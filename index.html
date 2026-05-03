@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Velour Skin — Shopify Portfolio | Jayaprasanna</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#F9F5EF;
+  --white:#FFFFFF;
+  --blush:#F2E8DF;
+  --rose:#C8856A;
+  --deep:#2B1F1A;
+  --mid:#6B4F42;
+  --soft:#A8887A;
+  --light:#EDE4DC;
+  --gold:#D4A574;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--bg);color:var(--deep);overflow-x:hidden}
+
+/* ── PORTFOLIO WRAPPER ── */
+.port-wrap{max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+
+/* ── HEADER ── */
+.port-header{text-align:center;padding:60px 0 48px}
+.port-tag{display:inline-flex;align-items:center;gap:8px;background:var(--rose);color:#fff;padding:6px 18px;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:500;border-radius:2px;margin-bottom:28px}
+.port-tag::before{content:'';width:6px;height:6px;background:#fff;border-radius:50%;opacity:0.7}
+.port-title{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,62px);font-weight:400;line-height:1.1;color:var(--deep);margin-bottom:16px}
+.port-title em{font-style:italic;color:var(--rose)}
+.port-sub{font-size:15px;color:var(--soft);max-width:520px;margin:0 auto 36px;line-height:1.8}
+.port-meta{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.meta-pill{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--light);padding:8px 18px;font-size:12px;color:var(--mid);border-radius:2px}
+.meta-dot{width:7px;height:7px;border-radius:50%;background:var(--rose)}
+
+/* ── TECH STACK ── */
+.tech-row{background:var(--white);border:1px solid var(--light);border-radius:8px;padding:32px 40px;margin:48px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px}
+.tech-item{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tech-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--soft);margin-bottom:4px}
+.tech-val{font-size:14px;font-weight:500;color:var(--deep)}
+.tech-divider{width:1px;height:40px;background:var(--light)}
+
+/* ── BROWSER MOCKUP ── */
+.browser{background:var(--white);border-radius:12px;box-shadow:0 24px 80px rgba(43,31,26,0.14),0 2px 8px rgba(43,31,26,0.06);overflow:hidden;margin:0 0 48px}
+.browser-bar{background:#F0ECE8;padding:14px 20px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #E4DDD7}
+.browser-dots{display:flex;gap:7px}
+.bd{width:12px;height:12px;border-radius:50%}
+.bd-r{background:#FF6059}.bd-y{background:#FFBD2E}.bd-g{background:#28CA41}
+.browser-url{flex:1;background:#fff;border:1px solid #E0D8D2;border-radius:4px;padding:6px 14px;font-size:11px;color:var(--soft);margin:0 16px;font-family:monospace}
+.browser-body{background:var(--bg);position:relative}
+
+/* SITE NAV */
+.s-nav{background:rgba(249,245,239,0.97);padding:16px 40px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(200,133,106,0.15);position:sticky;top:0;z-index:10}
+.s-logo{font-family:'Playfair Display',serif;font-size:20px;letter-spacing:4px;color:var(--deep)}
+.s-nav-links{display:flex;gap:28px}
+.s-nav-links span{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--mid);cursor:pointer;transition:color 0.2s}
+.s-nav-links span:hover{color:var(--rose)}
+.s-nav-btn{background:var(--rose);color:#fff;padding:9px 22px;font-size:11px;letter-spacing:2px;text-transform:uppercase;border:none;cursor:pointer;transition:background 0.2s}
+.s-nav-btn:hover{background:var(--deep)}
+
+/* HERO */
+.s-hero{display:grid;grid-template-columns:1fr 420px;min-height:440px;overflow:hidden}
+.s-hero-left{padding:56px 48px;display:flex;flex-direction:column;justify-content:center}
+.s-eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--rose);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.s-eyebrow::after{content:'';flex:1;height:1px;background:var(--rose);opacity:0.4;max-width:40px}
+.s-hero-h{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,48px);font-weight:400;line-height:1.15;color:var(--deep);margin-bottom:16px}
+.s-hero-h em{font-style:italic;color:var(--rose)}
+.s-hero-p{font-size:14px;color:var(--soft);line-height:1.8;max-width:340px;margin-bottom:28px}
+.s-cta-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.s-btn-main{background:var(--deep);color:#fff;padding:14px 28px;font-size:11px;letter-spacing:2px;text-transform:uppercase;border:none;cursor:pointer;transition:background 0.2s}
+.s-btn-main:hover{background:var(--rose)}
+.s-btn-ghost{background:transparent;color:var(--deep);padding:14px 28px;font-size:11px;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--deep);cursor:pointer;transition:all 0.2s}
+.s-btn-ghost:hover{border-color:var(--rose);color:var(--rose)}
+.s-trust-row{display:flex;gap:28px;margin-top:28px}
+.s-trust-item .num{font-family:'Playfair Display',serif;font-size:24px;color:var(--deep)}
+.s-trust-item .lbl{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--soft)}
+
+.s-hero-right{background:linear-gradient(160deg,var(--blush),var(--light));position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.s-hero-right::before{content:'';position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(200,133,106,0.12);top:-60px;right:-60px}
+.s-hero-right::after{content:'';position:absolute;width:160px;height:160px;border-radius:50%;background:rgba(200,133,106,0.1);bottom:-30px;left:-20px}
+.s-product{width:100px;height:190px;background:var(--deep);border-radius:40px;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:20px 20px 50px rgba(43,31,26,0.25),0 0 0 1px rgba(212,165,116,0.3)}
+.s-product::after{content:'VELOUR';font-family:'Playfair Display',serif;font-size:9px;letter-spacing:4px;color:var(--gold);writing-mode:vertical-lr;position:absolute}
+.s-badge{position:absolute;background:#fff;padding:8px 14px;font-size:9px;color:var(--mid);letter-spacing:1px;border-left:2px solid var(--rose);top:30px;left:16px;box-shadow:0 4px 16px rgba(0,0,0,0.08)}
+.s-badge2{position:absolute;background:var(--deep);padding:8px 14px;font-size:9px;color:var(--gold);letter-spacing:1px;bottom:40px;right:12px;box-shadow:0 4px 16px rgba(0,0,0,0.2)}
+
+/* BENEFITS */
+.s-benefits{background:var(--deep);padding:40px 48px;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.s-ben{padding:28px 32px;border-right:1px solid rgba(255,255,255,0.06)}
+.s-ben:last-child{border:none}
+.s-ben-icon{width:32px;height:32px;margin-bottom:14px;opacity:0.7}
+.s-ben-title{font-family:'Playfair Display',serif;font-size:16px;color:rgba(249,245,239,0.9);margin-bottom:6px}
+.s-ben-text{font-size:11px;color:rgba(249,245,239,0.4);line-height:1.7}
+
+/* INGREDIENTS */
+.s-ing{display:grid;grid-template-columns:1fr 1fr}
+.s-ing-left{padding:48px;background:var(--white)}
+.s-ing-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+.s-ing-h{font-family:'Playfair Display',serif;font-size:28px;font-weight:400;line-height:1.2;color:var(--deep);margin-bottom:28px}
+.s-ing-row{padding:14px 0;border-bottom:1px solid var(--light);display:flex;gap:14px;align-items:flex-start}
+.s-ing-num{font-family:'Playfair Display',serif;font-size:11px;color:var(--rose);min-width:22px;margin-top:2px}
+.s-ing-name{font-size:13px;font-weight:500;color:var(--deep);margin-bottom:3px}
+.s-ing-desc{font-size:11px;color:var(--soft);line-height:1.6}
+.s-ing-right{background:var(--blush);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.s-ing-right::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 60% 40%,rgba(200,133,106,0.2),transparent 65%)}
+.s-ing-circle{width:140px;height:140px;border-radius:50%;border:1px solid rgba(200,133,106,0.35);display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.s-ing-c2{width:90px;height:90px;border-radius:50%;background:rgba(200,133,106,0.15);border:1px solid rgba(200,133,106,0.3);display:flex;align-items:center;justify-content:center}
+.s-ing-text{font-family:'Playfair Display',serif;font-size:10px;letter-spacing:3px;color:var(--rose);text-align:center;line-height:1.6}
+
+/* HOW TO USE */
+.s-how{padding:48px;background:var(--light)}
+.s-how-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+.s-how-h{font-family:'Playfair Display',serif;font-size:24px;color:var(--deep);margin-bottom:28px}
+.s-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.s-step{background:var(--white);padding:24px 20px;transition:transform 0.2s}
+.s-step:hover{transform:translateY(-4px)}
+.s-step-n{font-family:'Playfair Display',serif;font-size:40px;color:var(--light);line-height:1;margin-bottom:12px;font-weight:700}
+.s-step-title{font-size:12px;font-weight:600;color:var(--deep);margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}
+.s-step-desc{font-size:11px;color:var(--soft);line-height:1.6}
+
+/* BEFORE AFTER */
+.s-ba{padding:48px;background:var(--deep)}
+.s-ba-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+.s-ba-h{font-family:'Playfair Display',serif;font-size:24px;color:rgba(249,245,239,0.9);margin-bottom:28px}
+.s-ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.s-ba-card{border:1px solid rgba(255,255,255,0.06);overflow:hidden}
+.s-ba-vis{display:grid;grid-template-columns:1fr 1fr;height:140px}
+.s-ba-b{background:rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(249,245,239,0.25)}
+.s-ba-a{background:rgba(200,133,106,0.18);display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--rose)}
+.s-ba-foot{background:rgba(255,255,255,0.03);padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+.s-ba-wk{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(249,245,239,0.3)}
+.s-ba-wkv{font-family:'Playfair Display',serif;font-size:16px;color:var(--gold)}
+
+/* REVIEWS */
+.s-rev{padding:48px;background:var(--bg)}
+.s-rev-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+.s-rev-h{font-family:'Playfair Display',serif;font-size:24px;color:var(--deep);margin-bottom:28px}
+.s-rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.s-rev-card{background:var(--white);padding:24px;border:1px solid var(--light)}
+.s-stars{color:var(--rose);font-size:12px;letter-spacing:2px;margin-bottom:12px}
+.s-rev-text{font-size:12px;color:var(--mid);line-height:1.7;margin-bottom:16px}
+.s-reviewer{display:flex;align-items:center;gap:10px}
+.s-rev-av{width:32px;height:32px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:14px;color:var(--rose)}
+.s-rev-name{font-size:12px;font-weight:500;color:var(--deep)}
+.s-rev-loc{font-size:10px;color:var(--soft)}
+
+/* FAQ */
+.s-faq{padding:40px 48px;background:var(--white)}
+.s-faq-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+.s-faq-h{font-family:'Playfair Display',serif;font-size:22px;color:var(--deep);margin-bottom:20px}
+.s-faq-row{padding:16px 0;border-bottom:1px solid var(--light);display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.s-faq-row:hover .s-faq-q{color:var(--rose)}
+.s-faq-q{font-size:13px;color:var(--deep);font-weight:500;transition:color 0.2s}
+.s-faq-plus{color:var(--rose);font-size:20px;line-height:1;transition:transform 0.3s}
+.s-faq-row.open .s-faq-plus{transform:rotate(45deg)}
+.s-faq-ans{font-size:12px;color:var(--soft);line-height:1.8;max-height:0;overflow:hidden;transition:max-height 0.4s ease,padding 0.3s}
+.s-faq-row.open + .s-faq-ans{max-height:120px;padding-bottom:14px}
+
+/* FINAL CTA */
+.s-fcta{background:var(--rose);padding:48px;text-align:center}
+.s-fcta-h{font-family:'Playfair Display',serif;font-size:32px;color:#fff;margin-bottom:10px}
+.s-fcta-sub{font-size:13px;color:rgba(255,255,255,0.7);margin-bottom:24px}
+.s-price-row{display:flex;gap:14px;align-items:center;justify-content:center;margin-bottom:24px;flex-wrap:wrap}
+.s-old-price{font-size:18px;color:rgba(255,255,255,0.45);text-decoration:line-through}
+.s-new-price{font-family:'Playfair Display',serif;font-size:44px;color:#fff;font-weight:400}
+.s-save-tag{background:var(--deep);color:var(--gold);padding:5px 14px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+.s-fcta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.s-fcta-btn1{background:#fff;color:var(--rose);padding:14px 36px;font-size:11px;letter-spacing:2px;text-transform:uppercase;border:none;cursor:pointer;font-weight:600;transition:all 0.2s}
+.s-fcta-btn1:hover{background:var(--deep);color:#fff}
+.s-fcta-btn2{background:transparent;color:#fff;padding:14px 36px;font-size:11px;letter-spacing:2px;text-transform:uppercase;border:1px solid rgba(255,255,255,0.5);cursor:pointer;transition:all 0.2s}
+.s-fcta-btn2:hover{background:rgba(255,255,255,0.1)}
+.s-guarantee{margin-top:16px;font-size:10px;color:rgba(255,255,255,0.5);letter-spacing:1px}
+
+/* FOOTER */
+.s-footer{background:var(--deep);padding:40px 48px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
+.s-footer-logo{font-family:'Playfair Display',serif;font-size:18px;letter-spacing:4px;color:var(--gold);margin-bottom:10px;display:block}
+.s-footer-desc{font-size:11px;color:rgba(249,245,239,0.3);line-height:1.7}
+.s-fcol h4{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);margin-bottom:14px}
+.s-fcol a{display:block;font-size:11px;color:rgba(249,245,239,0.35);text-decoration:none;margin-bottom:8px;transition:color 0.2s}
+.s-fcol a:hover{color:var(--gold)}
+.s-footer-bottom{background:#1a0e0a;padding:16px 48px;display:flex;justify-content:space-between;font-size:10px;color:rgba(249,245,239,0.2);flex-wrap:wrap;gap:8px}
+
+/* WHATSAPP */
+.s-wa-fixed{position:fixed;bottom:28px;right:28px;z-index:999;width:52px;height:52px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(37,211,102,0.45);cursor:pointer;transition:transform 0.3s}
+.s-wa-fixed:hover{transform:scale(1.12)}
+.s-wa-fixed svg{width:24px;height:24px;fill:white}
+
+/* FEATURE CALLOUTS */
+.s2-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--rose);margin-bottom:10px}
+.s2-title{font-family:'Playfair Display',serif;font-size:28px;font-weight:400;color:var(--deep);margin-bottom:28px;line-height:1.2}
+.s2-title em{font-style:italic;color:var(--rose)}
+.features-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:64px}
+.feat-card{background:var(--white);padding:28px 24px;border:1px solid var(--light);position:relative;overflow:hidden;transition:box-shadow 0.3s,transform 0.3s}
+.feat-card:hover{box-shadow:0 12px 40px rgba(200,133,106,0.12);transform:translateY(-4px)}
+.feat-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--rose)}
+.feat-num{font-family:'Playfair Display',serif;font-size:36px;color:var(--light);line-height:1;margin-bottom:8px;font-weight:700}
+.feat-title{font-size:13px;font-weight:600;color:var(--deep);margin-bottom:6px}
+.feat-desc{font-size:12px;color:var(--soft);line-height:1.6}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.port-tag{animation:fadeUp 0.6s ease 0.1s both}
+.port-title{animation:fadeUp 0.6s ease 0.25s both}
+.port-sub{animation:fadeUp 0.6s ease 0.4s both}
+.port-meta{animation:fadeUp 0.6s ease 0.55s both}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .s-hero{grid-template-columns:1fr}.s-hero-right{display:none}
+  .s-benefits{grid-template-columns:1fr}
+  .s-ing{grid-template-columns:1fr}.s-ing-right{display:none}
+  .s-steps{grid-template-columns:1fr 1fr}
+  .s-ba-grid,.s-rev-grid{grid-template-columns:1fr}
+  .s-footer{grid-template-columns:1fr 1fr;gap:28px}
+  .features-bar{grid-template-columns:1fr 1fr}
+  .s-nav-links{display:none}
+  .tech-row{justify-content:flex-start;gap:20px}
+  .tech-divider{display:none}
+}
+@media(max-width:560px){
+  .port-wrap{padding:24px 16px 60px}
+  .s-hero-left{padding:36px 24px}
+  .s-benefits{padding:32px 24px}
+  .s-ing-left,.s-how,.s-ba,.s-rev,.s-faq,.s-fcta,.s-footer{padding:36px 24px}
+  .s-steps{grid-template-columns:1fr}
+  .features-bar{grid-template-columns:1fr}
+  .s-footer{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<a class="s-wa-fixed" href="https://wa.me/919999999999?text=Hi!%20I%20want%20to%20know%20more%20about%20Velour%20Skin%20Serum" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<div class="port-wrap">
+
+  <!-- HEADER -->
+  <div class="port-header">
+    <div class="port-tag">Portfolio &middot; Case Study</div>
+    <h1 class="port-title">Velour Skin — Single Product<br><em>Shopify Store</em></h1>
+    <p class="port-sub">A conversion-optimised, mobile-first Shopify store built for a premium skincare brand running Facebook &amp; Instagram paid ads. This is exactly the type of store I build for clients.</p>
+    <div class="port-meta">
+      <div class="meta-pill"><div class="meta-dot"></div>Shopify Theme: Dawn (customised)</div>
+      <div class="meta-pill"><div class="meta-dot"></div>Razorpay + COD Integration</div>
+      <div class="meta-pill"><div class="meta-dot"></div>FB Pixel + GA4 Ready</div>
+      <div class="meta-pill"><div class="meta-dot"></div>Delivered in 3 Days</div>
+    </div>
+  </div>
+
+  <!-- TECH STACK -->
+  <div class="tech-row">
+    <div class="tech-item"><div class="tech-label">Platform</div><div class="tech-val">Shopify (Dawn)</div></div>
+    <div class="tech-divider"></div>
+    <div class="tech-item"><div class="tech-label">Payment</div><div class="tech-val">Razorpay + COD</div></div>
+    <div class="tech-divider"></div>
+    <div class="tech-item"><div class="tech-label">Analytics</div><div class="tech-val">FB Pixel + GA4</div></div>
+    <div class="tech-divider"></div>
+    <div class="tech-item"><div class="tech-label">Mobile Score</div><div class="tech-val">92 / 100</div></div>
+    <div class="tech-divider"></div>
+    <div class="tech-item"><div class="tech-label">WhatsApp</div><div class="tech-val">Integrated</div></div>
+    <div class="tech-divider"></div>
+    <div class="tech-item"><div class="tech-label">Timeline</div><div class="tech-val">3 Days</div></div>
+  </div>
+
+  <!-- BROWSER MOCKUP -->
+  <div class="browser">
+    <div class="browser-bar">
+      <div class="browser-dots">
+        <div class="bd bd-r"></div>
+        <div class="bd bd-y"></div>
+        <div class="bd bd-g"></div>
+      </div>
+      <div class="browser-url">vellourskin.myshopify.com</div>
+    </div>
+    <div class="browser-body">
+
+      <!-- NAV -->
+      <div class="s-nav">
+        <div class="s-logo">VELOUR</div>
+        <div class="s-nav-links">
+          <span>About</span><span>Ingredients</span><span>Results</span><span>FAQ</span>
+        </div>
+        <button class="s-nav-btn">Shop Now</button>
+      </div>
+
+      <!-- HERO -->
+      <div class="s-hero">
+        <div class="s-hero-left">
+          <div class="s-eyebrow">New &middot; Single Serum Formula</div>
+          <h2 class="s-hero-h">Skin That Glows<br>From <em>Within.</em></h2>
+          <p class="s-hero-p">One serum. Three clinically-proven actives. Built for Indian skin, Indian climate, and the results you actually deserve.</p>
+          <div class="s-cta-row">
+            <button class="s-btn-main">Buy Now — ₹999</button>
+            <button class="s-btn-ghost">See Results →</button>
+          </div>
+          <div class="s-trust-row">
+            <div class="s-trust-item"><div class="num">4.9★</div><div class="lbl">Rating</div></div>
+            <div class="s-trust-item"><div class="num">3,100+</div><div class="lbl">Customers</div></div>
+            <div class="s-trust-item"><div class="num">28 Days</div><div class="lbl">Guarantee</div></div>
+          </div>
+        </div>
+        <div class="s-hero-right">
+          <div class="s-badge">Dermatologist Tested</div>
+          <div class="s-product"></div>
+          <div class="s-badge2">Paraben Free &middot; Vegan</div>
+        </div>
+      </div>
+
+      <!-- BENEFITS -->
+      <div class="s-benefits">
+        <div class="s-ben">
+          <svg class="s-ben-icon" viewBox="0 0 32 32" fill="none" stroke="#C8856A" stroke-width="1.2"><circle cx="16" cy="16" r="10"/><circle cx="16" cy="16" r="5"/></svg>
+          <div class="s-ben-title">Deep Hydration</div>
+          <p class="s-ben-text">Hyaluronic micro-spheres penetrate 5 layers. Skin stays plump for 72 hours after one application.</p>
+        </div>
+        <div class="s-ben">
+          <svg class="s-ben-icon" viewBox="0 0 32 32" fill="none" stroke="#C8856A" stroke-width="1.2"><path d="M8 24l8-16 8 16"/><line x1="10" y1="18" x2="22" y2="18"/></svg>
+          <div class="s-ben-title">Visibly Brighter</div>
+          <p class="s-ben-text">Tranexamic + Niacinamide fades dark spots in 14 days. Clinically measured results.</p>
+        </div>
+        <div class="s-ben">
+          <svg class="s-ben-icon" viewBox="0 0 32 32" fill="none" stroke="#C8856A" stroke-width="1.2"><path d="M16 6v20M6 16h20"/><circle cx="16" cy="16" r="10"/></svg>
+          <div class="s-ben-title">Anti-Ageing</div>
+          <p class="s-ben-text">Bakuchiol reduces fine lines without irritation. Safe for all skin types.</p>
+        </div>
+      </div>
+
+      <!-- INGREDIENTS -->
+      <div class="s-ing">
+        <div class="s-ing-left">
+          <div class="s-ing-label">What's Inside</div>
+          <h3 class="s-ing-h">Rare actives.<br>Real science.</h3>
+          <div class="s-ing-row"><span class="s-ing-num">01</span><div><div class="s-ing-name">Bakuchiol Extract</div><div class="s-ing-desc">Nature's retinol. Stimulates collagen, zero irritation.</div></div></div>
+          <div class="s-ing-row"><span class="s-ing-num">02</span><div><div class="s-ing-name">Tranexamic Acid 3%</div><div class="s-ing-desc">Next-gen brightener. Reduces melasma in 4 weeks.</div></div></div>
+          <div class="s-ing-row"><span class="s-ing-num">03</span><div><div class="s-ing-name">Triple HA Complex</div><div class="s-ing-desc">Hydrates surface, mid, and deep dermis simultaneously.</div></div></div>
+          <div class="s-ing-row"><span class="s-ing-num">04</span><div><div class="s-ing-name">Niacinamide 10%</div><div class="s-ing-desc">Tightens pores, controls sebum, strengthens barrier.</div></div></div>
+        </div>
+        <div class="s-ing-right">
+          <div class="s-ing-circle"><div class="s-ing-c2"><div class="s-ing-text">PURE<br>FORMULA</div></div></div>
+        </div>
+      </div>
+
+      <!-- HOW TO USE -->
+      <div class="s-how">
+        <div class="s-how-label">Ritual</div>
+        <h3 class="s-how-h">60 seconds. All day glow.</h3>
+        <div class="s-steps">
+          <div class="s-step"><div class="s-step-n">01</div><div class="s-step-title">Cleanse</div><p class="s-step-desc">Clean, damp face. Pat dry — never rub.</p></div>
+          <div class="s-step"><div class="s-step-n">02</div><div class="s-step-title">Apply</div><p class="s-step-desc">2–3 drops. Press gently into skin.</p></div>
+          <div class="s-step"><div class="s-step-n">03</div><div class="s-step-title">Moisturise</div><p class="s-step-desc">Layer your regular moisturiser on top.</p></div>
+          <div class="s-step"><div class="s-step-n">04</div><div class="s-step-title">Protect</div><p class="s-step-desc">SPF every morning. Non-negotiable.</p></div>
+        </div>
+      </div>
+
+      <!-- BEFORE AFTER -->
+      <div class="s-ba">
+        <div class="s-ba-label">Real Results</div>
+        <h3 class="s-ba-h">What 28 days actually looks like.</h3>
+        <div class="s-ba-grid">
+          <div class="s-ba-card"><div class="s-ba-vis"><div class="s-ba-b">Before</div><div class="s-ba-a">After</div></div><div class="s-ba-foot"><span class="s-ba-wk">Duration</span><span class="s-ba-wkv">14 Days</span></div></div>
+          <div class="s-ba-card"><div class="s-ba-vis"><div class="s-ba-b">Before</div><div class="s-ba-a">After</div></div><div class="s-ba-foot"><span class="s-ba-wk">Duration</span><span class="s-ba-wkv">21 Days</span></div></div>
+          <div class="s-ba-card"><div class="s-ba-vis"><div class="s-ba-b">Before</div><div class="s-ba-a">After</div></div><div class="s-ba-foot"><span class="s-ba-wk">Duration</span><span class="s-ba-wkv">28 Days</span></div></div>
+        </div>
+      </div>
+
+      <!-- REVIEWS -->
+      <div class="s-rev">
+        <div class="s-rev-label">Customer Love</div>
+        <h3 class="s-rev-h">3,100 people. Real results.</h3>
+        <div class="s-rev-grid">
+          <div class="s-rev-card"><div class="s-stars">★★★★★</div><p class="s-rev-text">"My pigmentation faded in 3 weeks. First serum that actually worked for me."</p><div class="s-reviewer"><div class="s-rev-av">P</div><div><div class="s-rev-name">Priya S. &middot; Mumbai</div><div class="s-rev-loc">Verified Buyer</div></div></div></div>
+          <div class="s-rev-card"><div class="s-stars">★★★★★</div><p class="s-rev-text">"Skin stays hydrated all day in AC. My friends keep asking what I use."</p><div class="s-reviewer"><div class="s-rev-av">A</div><div><div class="s-rev-name">Ananya R. &middot; Bangalore</div><div class="s-rev-loc">Verified Buyer</div></div></div></div>
+          <div class="s-rev-card"><div class="s-stars">★★★★★</div><p class="s-rev-text">"My dermatologist asked what I changed. Order with full confidence."</p><div class="s-reviewer"><div class="s-rev-av">N</div><div><div class="s-rev-name">Neha K. &middot; Delhi</div><div class="s-rev-loc">Verified Buyer</div></div></div></div>
+        </div>
+      </div>
+
+      <!-- FAQ -->
+      <div class="s-faq">
+        <div class="s-faq-label">Questions</div>
+        <h3 class="s-faq-h">Everything you need to know.</h3>
+
+        <div class="s-faq-row" onclick="this.classList.toggle('open')">
+          <span class="s-faq-q">Is it safe for sensitive skin?</span><span class="s-faq-plus">+</span>
+        </div>
+        <div class="s-faq-ans">Yes. Velour is dermatologist tested, free from parabens, sulfates, alcohol and artificial fragrance. Bakuchiol is specifically chosen for sensitive skin types.</div>
+
+        <div class="s-faq-row" onclick="this.classList.toggle('open')">
+          <span class="s-faq-q">When will I see results?</span><span class="s-faq-plus">+</span>
+        </div>
+        <div class="s-faq-ans">Most customers see a visible glow in 7–10 days. Significant brightening by day 21. Full results at 28 days of consistent use.</div>
+
+        <div class="s-faq-row" onclick="this.classList.toggle('open')">
+          <span class="s-faq-q">Do you offer Cash on Delivery?</span><span class="s-faq-plus">+</span>
+        </div>
+        <div class="s-faq-ans">Yes! We offer Razorpay (cards, UPI, net banking) and Cash on Delivery across India. COD orders ship within 24 hours.</div>
+
+        <div class="s-faq-row" onclick="this.classList.toggle('open')">
+          <span class="s-faq-q">What is your return policy?</span><span class="s-faq-plus">+</span>
+        </div>
+        <div class="s-faq-ans">30-day satisfaction guarantee. If you're unhappy with results, contact us via WhatsApp for a full refund — no questions asked.</div>
+      </div>
+
+      <!-- FINAL CTA -->
+      <div class="s-fcta">
+        <h3 class="s-fcta-h">Your skin's best decision starts today.</h3>
+        <p class="s-fcta-sub">Free shipping &middot; COD available &middot; 30-day money back guarantee</p>
+        <div class="s-price-row">
+          <span class="s-old-price">₹1,599</span>
+          <span class="s-new-price">₹999</span>
+          <span class="s-save-tag">Save 37%</span>
+        </div>
+        <div class="s-fcta-btns">
+          <button class="s-fcta-btn1">Add to Cart — ₹999</button>
+          <button class="s-fcta-btn2">Pay via UPI / COD</button>
+        </div>
+        <p class="s-guarantee">🔒 Secure checkout &middot; Ships in 24 hrs &middot; Easy returns</p>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="s-footer">
+        <div>
+          <span class="s-footer-logo">VELOUR</span>
+          <p class="s-footer-desc">A skincare brand built on science, honesty, and the belief that great skin is for everyone in India.</p>
+        </div>
+        <div class="s-fcol"><h4>Shop</h4><a href="#">Velour Serum</a><a href="#">Bundles</a><a href="#">Gifting</a></div>
+        <div class="s-fcol"><h4>Company</h4><a href="#">About Us</a><a href="#">Our Science</a><a href="#">Contact</a></div>
+        <div class="s-fcol"><h4>Support</h4><a href="#">Shipping &amp; Returns</a><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a></div>
+      </div>
+      <div class="s-footer-bottom">
+        <span>© 2025 Velour Skin. All rights reserved.</span>
+        <span>Made in India 🇮🇳</span>
+      </div>
+
+    </div><!-- end browser-body -->
+  </div><!-- end browser -->
+
+  <!-- WHAT I DELIVER -->
+  <div class="s2-label">What I Deliver</div>
+  <div class="s2-title">Everything this client needs.<br><em>Already built in.</em></div>
+  <div class="features-bar">
+    <div class="feat-card">
+      <div class="feat-num">01</div>
+      <div class="feat-title">Ads-Ready Landing Page</div>
+      <p class="feat-desc">Hero structured for Facebook & Instagram traffic. Every section reduces bounce and pushes toward checkout.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">02</div>
+      <div class="feat-title">Razorpay + COD</div>
+      <p class="feat-desc">Full payment gateway integration — UPI, cards, net banking plus Cash on Delivery. India-first checkout.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">03</div>
+      <div class="feat-title">FB Pixel + GA4</div>
+      <p class="feat-desc">Pixel events fire on Add to Cart, Initiate Checkout, and Purchase. Google Analytics 4 from day one.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-num">04</div>
+      <div class="feat-title">Mobile-First & Fast</div>
+      <p class="feat-desc">PageSpeed 90+ on mobile. Lazy loading, compressed assets, minimal scripts. Your ad spend doesn't leak.</p>
+    </div>
+  </div>
+
+</div><!-- end port-wrap -->
+
+</body>
+</html>
